@@ -1,0 +1,45 @@
+# TinyConformerStructuredCTC reference config
+# Used for the trained release weights.
+
+seed: 42
+
+target_sr: 16000
+n_mels: 80
+win_ms: 25.0
+hop_ms: 10.0
+f_min: 20.0
+f_max: 7600.0
+
+batch_size: 48
+eval_batch_size: 12
+num_workers: 0
+epochs: 45
+
+lr: 2.0e-3
+weight_decay: 1.0e-4
+grad_clip: 5.0
+amp: true
+
+d_model: 176
+n_layers: 6
+n_heads: 4
+ff_mult: 3
+conv_kernel: 31
+dropout: 0.12
+
+lambda_high: 0.15
+lambda_low: 0.15
+lambda_digits: 0.10
+
+use_speed: true
+speed_values: [0.9, 1.0, 1.1]
+use_wave_aug: true
+gain_db: 6.0
+noise_prob: 0.35
+packet_loss_prob: 0.25
+
+use_specaug: true
+freq_masks: 2
+time_masks: 2
+freq_mask_max: 10
+time_mask_max: 35

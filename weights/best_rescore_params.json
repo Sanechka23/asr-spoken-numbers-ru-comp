@@ -1,0 +1,10 @@
+{
+  "top_high": 20,
+  "top_low": 30,
+  "digit_pos_topk": 5,
+  "digit_beam_size": 300,
+  "ctc_weight": 1.2591739032807818,
+  "ctc_len_power": 0.5371152131676004,
+  "w_hl": 0.09445931248606927,
+  "w_digit": 0.22310265475168575
+}

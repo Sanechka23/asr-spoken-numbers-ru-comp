@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# data and runs (downloaded / generated, not committed)
+data/
+runs/
+*.zip
+
+# generated artefacts
+submission.csv
+*.log
+
+# weights — distribute via GitHub Releases, not in-repo
+weights/*.pt
+!weights/.gitkeep
+
+.DS_Store
+.vscode/
+.idea/
